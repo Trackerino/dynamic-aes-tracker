@@ -1970,7 +1970,14 @@
       "guid": "28B555EE76549C7FD7FCC4CFD884FB9A",
       "key": "943cf214f12709aa0df183302216a19f1dc964bee07ccac0127217206773ec66",
       "cosmeticIds": [
-         "Character_CedarHaze"
+         "Backpack_CedarHaze",
+         "Backpack_CedarHazeWreck",
+         "Backpack_CedarHaze_Bass",
+         "Backpack_HeaterVilla",
+         "Backpack_HeaterVilla_DrumStick",
+         "Character_CedarHaze",
+         "EID_CedarHaze",
+         "Pickaxe_HeaterVillaMiss"
       ]
    },
    {
@@ -4652,6 +4659,7 @@
       "key": "736b7d42e4d7c07c3a308c04ccfe213b82f60ee8f6f1955b02de2616a27e886d",
       "cosmeticIds": [
          "Shoes_DanderClay",
+         "Shoes_LethalFluff",
          "Shoes_PurityJadeAloe",
          "Shoes_PurityJadeYen",
          "Shoes_RunnerNova",
