@@ -10905,6 +10905,13 @@
       "cosmeticIds": []
    },
    {
+      "guid": "F6E74C7F28CB532DB5829615C48E35F8",
+      "key": "476e146f2ea5b20ebb17c1c05b6509e0c843022e414e9dafe3ccb04a82301d70",
+      "cosmeticIds": [
+         "EID_ShoeShine"
+      ]
+   },
+   {
       "guid": "F6E92DDBC70C8184E837D31905B2F2A7",
       "key": "50248f6ad4fecafdd81f6c742acfb61925e1492bbedd9bd9b3a2da8b7a0e8b46",
       "cosmeticIds": [
