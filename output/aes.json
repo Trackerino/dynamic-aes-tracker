@@ -8645,6 +8645,20 @@
       ]
    },
    {
+      "guid": "C608A6DDFDF542B6999222F353C49464",
+      "key": "da4cbc237e450bb6300fa43823c3094a2a56db34cd1283d1f3a5b0d49f4e5d7f",
+      "cosmeticIds": [
+         "Backpack_MowerSeemRide",
+         "Backpack_MowerSeemSoot",
+         "Backpack_MowerSeemTile",
+         "EID_MowerSeemRide",
+         "EID_MowerSeemSoot",
+         "Pickaxe_MowerSeemRide",
+         "Pickaxe_MowerSeemSoot",
+         "Pickaxe_MowerSeemTile_Mic"
+      ]
+   },
+   {
       "guid": "C61E057F57D56B6DB06CEF14D9A29033",
       "key": "bd1a2a2856bc912ceb268430bc3223c82b291a376fb1e71a35fee5039679256c",
       "cosmeticIds": [
