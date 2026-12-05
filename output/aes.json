@@ -747,6 +747,13 @@
       "cosmeticIds": []
    },
    {
+      "guid": "0E431E5FAEFA470CDAED179883DC5798",
+      "key": "9f461bc16d52ba9fe569dd7c154deb65754f1bf6cc3dbb4c09b44b6c8ad1dc58",
+      "cosmeticIds": [
+         "GameFeaturePlugin_HypeWhaleNight"
+      ]
+   },
+   {
       "guid": "0EBAD64EEBF8F23CD123EE324606E44B",
       "key": "ec6c91549f36383d2b96f5566db71b754679522ec27eb60fdc761d07e6b06764",
       "cosmeticIds": [
