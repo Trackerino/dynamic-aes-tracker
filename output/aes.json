@@ -2466,6 +2466,13 @@
       "cosmeticIds": []
    },
    {
+      "guid": "33E8E47E3A88A85EEDD44729D243E114",
+      "key": "fe478a0df82eaa5650e2a9055b9c47bd2b8608c08955c55087641f733fddc8f7",
+      "cosmeticIds": [
+         "GameFeaturePlugin_HypeWhalePre"
+      ]
+   },
+   {
       "guid": "340C0957F37B985956E74242A9487B5A",
       "key": "0a221226e34fca671b237b4903121a35f18270706bd6db5216bfbee1ce43431d",
       "cosmeticIds": []
