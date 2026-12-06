@@ -4856,7 +4856,8 @@
       "guid": "690C8334ABFB0FC8EDD0873FC35FE8CB",
       "key": "34913da2f5bece5a21a898ee4c45028d67aceddbfaba482f71bbf140b7411fc6",
       "cosmeticIds": [
-         "Companion_PrankCarbon"
+         "Companion_PrankCarbon",
+         "Pickaxe_PrankCarbon"
       ]
    },
    {
