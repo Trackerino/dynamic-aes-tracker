@@ -1794,6 +1794,13 @@
       ]
    },
    {
+      "guid": "2501B9A5339258B6F12D482242EB96BC",
+      "key": "6cedcdf2d2606948aabe4233caf5e9ef8a6f057141d3c6b7fdd121441bc227f9",
+      "cosmeticIds": [
+         "EID_HugeLeap"
+      ]
+   },
+   {
       "guid": "2539F3ABC173915852179F37AA4FB3F1",
       "key": "71c0b4cbd075adb07235901ef5c765e7f433de5fc1f143e8d6eddd12a0666368",
       "cosmeticIds": [
@@ -2723,7 +2730,17 @@
       "guid": "38F9371EF7449EB06EF39E0C3977550A",
       "key": "e270aba41bd7612d63555f755e9a86ac0912bb1463dcd2817ce09e218fcaf98b",
       "cosmeticIds": [
-         "Character_DryerPawn"
+         "Backpack_DryerPawn",
+         "Backpack_DryerPawn_Mic",
+         "Backpack_SwanSmog",
+         "Backpack_SwanSmog_Mic",
+         "Character_DryerPawn",
+         "EID_DryerPawn",
+         "Pickaxe_DryerPawn",
+         "Pickaxe_SwanSmog",
+         "Pickaxe_SwanSmog_Mic",
+         "Shoes_DryerPawn",
+         "Wrap_SwanSmog"
       ]
    },
    {
