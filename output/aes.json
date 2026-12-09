@@ -6509,6 +6509,13 @@
       "cosmeticIds": []
    },
    {
+      "guid": "90C4F2044F1E188BF59D949010E9B5CC",
+      "key": "484bf1748e47f646cafd979763a3bde3e65e2f814595f34306d756133b6c25b2",
+      "cosmeticIds": [
+         "Character_HotRanchPit"
+      ]
+   },
+   {
       "guid": "90D6945E3508DADBD636438D952DD287",
       "key": "1b49b04552216207fbf0ad701128beb4a70e0390c973fd5fd541bb4562146bb7",
       "cosmeticIds": [
