@@ -3695,6 +3695,13 @@
       ]
    },
    {
+      "guid": "4E04053517E8FEDB2C90A4650D925819",
+      "key": "405f5a0090b3cfd274ef3810a0ef21e5f1b2f1e3a262d327d77ba758f707a964",
+      "cosmeticIds": [
+         "EID_CleverMagnet"
+      ]
+   },
+   {
       "guid": "4E78E447E038BED1C9DDD5950DE334B4",
       "key": "53eb59ea8d5324dac4e5d6dc599eb3dea8aa25b7fbf011c765a2e12e679a6816",
       "cosmeticIds": []
