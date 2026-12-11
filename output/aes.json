@@ -5966,6 +5966,13 @@
       ]
    },
    {
+      "guid": "8237524539A6D61D95255A1A34E3FE06",
+      "key": "7b96cd3dcce85f61d1ef6e55751fe350157013ee930e0fd5635f371d321c10d4",
+      "cosmeticIds": [
+         "EID_LandLubbers"
+      ]
+   },
+   {
       "guid": "824E9EFFEB0EBD1CF7039D36C4C50E63",
       "key": "f386ff41a1a4199c5b3411e260530277b01f9210dfd46aa2269c8f438edf1441",
       "cosmeticIds": []
@@ -6519,7 +6526,13 @@
       "guid": "90C4F2044F1E188BF59D949010E9B5CC",
       "key": "484bf1748e47f646cafd979763a3bde3e65e2f814595f34306d756133b6c25b2",
       "cosmeticIds": [
-         "Character_HotRanchPit"
+         "Backpack_HotRanchTilt",
+         "Backpack_HotRanch_Guitar",
+         "Character_HotRanchPit",
+         "EID_HotRanchPit",
+         "EID_HotRanchRip",
+         "EID_HotRanchTilt",
+         "Wrap_HotRanch"
       ]
    },
    {
