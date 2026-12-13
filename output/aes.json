@@ -3009,7 +3009,16 @@
       "guid": "3E64B11EC66D0491D8899AB5CC492E26",
       "key": "fe300b454de7a8b029dc5f340afe3676e045271072b00e250d06942408311669",
       "cosmeticIds": [
-         "Character_GeoidTusk"
+         "Backpack_FilterSamba",
+         "Backpack_GeoidTusk",
+         "Backpack_MatchHockey",
+         "Character_GeoidTusk",
+         "Companion_DiaryFlash",
+         "EID_GeoidTusk",
+         "LoadingScreen_GeoidTusk",
+         "Pickaxe_GeoidTusk",
+         "Pickaxe_MatchHockey",
+         "Shoes_GeoidTusk"
       ]
    },
    {
@@ -10478,7 +10487,8 @@
       "guid": "E9DA709B5F30B7F2D9B3CE8B567B6D9E",
       "key": "c15b904029903698575c197ae507c9c82c219040e8727c5f366dd4d8176453d6",
       "cosmeticIds": [
-         "Character_LarkEarwig"
+         "Character_LarkEarwig",
+         "LoadingScreen_LarkEarwig"
       ]
    },
    {
