@@ -1108,6 +1108,13 @@
       ]
    },
    {
+      "guid": "16585EB7EFC2BD9090446CF9CFCA6DCE",
+      "key": "1d3e365a79b59ac32b397226d21e774a7af9a7a8eebfbbae77829a349f8e3b4b",
+      "cosmeticIds": [
+         "Character_GearRecent"
+      ]
+   },
+   {
       "guid": "16AA34A6BBC7D38FC58CD0D11588A21E",
       "key": "054cac1a2535947b0b75610777bd8318cd3cfaace62b9e6f162dd86467b24c6d",
       "cosmeticIds": [
@@ -5135,6 +5142,13 @@
       "key": "d08292f6801ee3314c5ab20e74653a2a0e279c72c20c00cd2f2da2b1e1ec4e0c",
       "cosmeticIds": [
          "EID_Nostalgic"
+      ]
+   },
+   {
+      "guid": "6D9E31A1600B812A8447A929A582D714",
+      "key": "3458d5361c9c5682abf7886cedd8b7ee887b9df0ec9f87a2bf2959f58566a503",
+      "cosmeticIds": [
+         "Character_StokeCrepe"
       ]
    },
    {
