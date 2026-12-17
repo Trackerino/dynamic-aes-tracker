@@ -2616,6 +2616,13 @@
       ]
    },
    {
+      "guid": "367F0D80412B34425774B3DA92F0E19C",
+      "key": "b426f43c2158599ee0993903dce65d04f5083b9dbe89b26f1d0eb79a240b9323",
+      "cosmeticIds": [
+         "CarBody_CatnapAlto"
+      ]
+   },
+   {
       "guid": "3680306271445984B14C55F541805805",
       "key": "abc7c3188c3aa03dcd061daac633dc6ad4e7b1826c44450ae4cf14dc01903869",
       "cosmeticIds": []
