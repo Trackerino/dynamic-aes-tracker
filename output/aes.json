@@ -1768,6 +1768,13 @@
       ]
    },
    {
+      "guid": "247B3751FBE06B55D08711EACC9F9B14",
+      "key": "e03e2296254575698d6f0a9e2a41650623b6f60feb5b4d6650d5b85ec57d7af5",
+      "cosmeticIds": [
+         "Character_DashCrumpled"
+      ]
+   },
+   {
       "guid": "249B130C31906DBC2574108F774E70F2",
       "key": "4d489fbdec5390cc4e02a97e9216786b0cce0cac6044d8c3f08643bf451d0874",
       "cosmeticIds": [
@@ -8355,6 +8362,13 @@
       ]
    },
    {
+      "guid": "BC67147BE203F3533781C08C7B013F9B",
+      "key": "61a14215165c5b3c47be437621fc677afdacefb4f3f181d9048d3c8249188e73",
+      "cosmeticIds": [
+         "JIDO_Character_DashCrumpled"
+      ]
+   },
+   {
       "guid": "BCDEFDBBBD78E941085864D2E35C8B38",
       "key": "372c108e93ea43361b9bb32351fb6ccd88e8272feae82dfcc9b24bdd9ee66744",
       "cosmeticIds": [
@@ -9038,6 +9052,13 @@
          "BID_276_Pug",
          "Pickaxe_ID_215_Pug",
          "Wrap_071_Pug"
+      ]
+   },
+   {
+      "guid": "CCB92A13C155F5CED5D9CA1A47BBA0B4",
+      "key": "d8b622938e399650dc19d6a5ced7ac901a39695ddb361d9bd472e75f3e90047c",
+      "cosmeticIds": [
+         "Character_YachtApricot"
       ]
    },
    {
