@@ -1295,6 +1295,13 @@
       "cosmeticIds": []
    },
    {
+      "guid": "1A46677BE1C9A719DB99DA857E1BA5E8",
+      "key": "0a8d2de7d708b472cfd153247196620fbcf4b647ceefad60bd5e56d9aa10d11b",
+      "cosmeticIds": [
+         "CarBody_TwilightEagleT1"
+      ]
+   },
+   {
       "guid": "1A5E2F9951B92EF4F7BD32E6539570B6",
       "key": "5c9ab09a243aa75a8c3bb827d43c7fbfd110480727e46c743a9bc953f259ddeb",
       "cosmeticIds": [
