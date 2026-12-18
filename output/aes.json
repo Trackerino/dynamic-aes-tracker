@@ -2826,6 +2826,13 @@
       "cosmeticIds": []
    },
    {
+      "guid": "3A8414E8311C619AEAD7FECA735E344E",
+      "key": "64790e8f16c4fa8051221b78c33b8e9876aa51651ff93b364d8d10e115c8b468",
+      "cosmeticIds": [
+         "Character_IslandDepth"
+      ]
+   },
+   {
       "guid": "3AA9D1B5DCC39A932C9D6FC201C5F327",
       "key": "902a0ed87c6ae15d6e1ccf6921faa530e1514f21aa49e5bc3181221447a7ea67",
       "cosmeticIds": []
