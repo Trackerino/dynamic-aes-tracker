@@ -1785,7 +1785,11 @@
       "guid": "247B3751FBE06B55D08711EACC9F9B14",
       "key": "e03e2296254575698d6f0a9e2a41650623b6f60feb5b4d6650d5b85ec57d7af5",
       "cosmeticIds": [
-         "Character_DashCrumpled"
+         "Backpack_DashCrumpled",
+         "Backpack_YachtApricot",
+         "Character_DashCrumpled",
+         "Pickaxe_DashCrumpled",
+         "Pickaxe_YachtApricot"
       ]
    },
    {
@@ -2619,7 +2623,9 @@
       "guid": "367F0D80412B34425774B3DA92F0E19C",
       "key": "b426f43c2158599ee0993903dce65d04f5083b9dbe89b26f1d0eb79a240b9323",
       "cosmeticIds": [
-         "CarBody_CatnapAlto"
+         "CarBody_CatnapAlto",
+         "Wheel_CatnapAlto01",
+         "Wheel_WisdomFinished01"
       ]
    },
    {
@@ -6046,7 +6052,10 @@
       "guid": "827CCDF9860DC8D02C52F1C778DAD7DC",
       "key": "35e7c90175560a11a1aa91440d2243e30d2b8bd8c13679359483cd7f4e4ebf66",
       "cosmeticIds": [
-         "CarBody_Pixie2"
+         "CarBody_Pixie2",
+         "Wheel_Pixie",
+         "Wheel_PixieB",
+         "Wheel_PixieCruisin"
       ]
    },
    {
@@ -8405,6 +8414,8 @@
       "guid": "BC67147BE203F3533781C08C7B013F9B",
       "key": "61a14215165c5b3c47be437621fc677afdacefb4f3f181d9048d3c8249188e73",
       "cosmeticIds": [
+         "Character_DashCrumpled",
+         "EID_DashCrumpled",
          "JIDO_Character_DashCrumpled"
       ]
    },
