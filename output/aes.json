@@ -1111,7 +1111,12 @@
       "guid": "16585EB7EFC2BD9090446CF9CFCA6DCE",
       "key": "1d3e365a79b59ac32b397226d21e774a7af9a7a8eebfbbae77829a349f8e3b4b",
       "cosmeticIds": [
-         "Character_GearRecent"
+         "Backpack_GearRecent",
+         "Backpack_StokeCrepe",
+         "Character_GearRecent",
+         "EID_GearRecent",
+         "Pickaxe_GearRecent",
+         "Wrap_GearRecent"
       ]
    },
    {
@@ -1902,6 +1907,13 @@
          "Character_MileAhoy",
          "Character_PlayfulAero",
          "Character_SolveBade"
+      ]
+   },
+   {
+      "guid": "26C4E0C0E15F691655F2F83F1909AF96",
+      "key": "1a2e876b30b016a6606d9a9cbf6312f4735a2e9b6f4eeec1945e52ee05d6c9aa",
+      "cosmeticIds": [
+         "EID_CashCraze"
       ]
    },
    {
@@ -5175,7 +5187,8 @@
       "guid": "6D9E31A1600B812A8447A929A582D714",
       "key": "3458d5361c9c5682abf7886cedd8b7ee887b9df0ec9f87a2bf2959f58566a503",
       "cosmeticIds": [
-         "Character_StokeCrepe"
+         "Character_StokeCrepe",
+         "Pickaxe_StokeCrepe"
       ]
    },
    {
