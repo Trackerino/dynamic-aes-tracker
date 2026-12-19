@@ -2012,6 +2012,13 @@
       "cosmeticIds": []
    },
    {
+      "guid": "28210678F7823F992D3155A6336ABD2B",
+      "key": "cd2e7ec0cb989f82c0fd9e896425e952485411dab861c12b59c8c0fb32cb5498",
+      "cosmeticIds": [
+         "Companion_JewelTest"
+      ]
+   },
+   {
       "guid": "28267BB6EF5A4EA0E48E17D5243502B6",
       "key": "51dcd0027b5df61c57e624d0f621d2eee9e1d568abbbe0b580a8d9d3426c3cc4",
       "cosmeticIds": [
