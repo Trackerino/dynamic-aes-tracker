@@ -4184,6 +4184,13 @@
       "cosmeticIds": []
    },
    {
+      "guid": "5776E7D34B701EF189F91E5ADD00AFE2",
+      "key": "43174d650e720eec49ecccd2d3e00b49a5672a0d6ae2db2e1b190367500b21a9",
+      "cosmeticIds": [
+         "Backpack_BreachCastleAward"
+      ]
+   },
+   {
       "guid": "578DA5D582A996DA819F409BE37C39DB",
       "key": "f0a76ba4b788ec959c3e8cdc5267bb92f495860ab1c26474fda87887e9c258bb",
       "cosmeticIds": []
