@@ -4187,7 +4187,11 @@
       "guid": "5776E7D34B701EF189F91E5ADD00AFE2",
       "key": "43174d650e720eec49ecccd2d3e00b49a5672a0d6ae2db2e1b190367500b21a9",
       "cosmeticIds": [
-         "Backpack_BreachCastleAward"
+         "Backpack_BreachCastleAct",
+         "Backpack_BreachCastleAward",
+         "EID_BreachCastle",
+         "Pickaxe_BreachCastleAct",
+         "Pickaxe_BreachCastleAward"
       ]
    },
    {
