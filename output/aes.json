@@ -2015,7 +2015,10 @@
       "guid": "28210678F7823F992D3155A6336ABD2B",
       "key": "cd2e7ec0cb989f82c0fd9e896425e952485411dab861c12b59c8c0fb32cb5498",
       "cosmeticIds": [
-         "Companion_JewelTest"
+         "Backpack_WhistleSlogan",
+         "Companion_JewelTest",
+         "Companion_StoryStern",
+         "Pickaxe_WhistleSlogan"
       ]
    },
    {
@@ -2848,7 +2851,12 @@
       "guid": "3A8414E8311C619AEAD7FECA735E344E",
       "key": "64790e8f16c4fa8051221b78c33b8e9876aa51651ff93b364d8d10e115c8b468",
       "cosmeticIds": [
-         "Character_IslandDepth"
+         "Backpack_IslandDepth",
+         "Character_IslandDepth",
+         "Character_WhistleSlogan",
+         "EID_IslandDepth",
+         "EID_WhistleSlogan",
+         "Pickaxe_IslandDepth"
       ]
    },
    {
@@ -4044,6 +4052,13 @@
       "key": "9ce69870e6fa70e820ab073e991889ecb244b34aaf6a2321c47ff2597a2ef90e",
       "cosmeticIds": [
          "EID_LimaBean"
+      ]
+   },
+   {
+      "guid": "549726834F0D7FF965B00BC951F047F6",
+      "key": "4d76a4a7c1c65e9295a8f686a761a8f05d30f23e20ebeb54e260b1dfb6a52e29",
+      "cosmeticIds": [
+         "EID_MoonBeams"
       ]
    },
    {
