@@ -8031,7 +8031,10 @@
       "guid": "B21B0C33C6E9A497B455326FB8BFBBC7",
       "key": "641e73d9f954d0f22948dc4854ec42032f6a438a046919ca2f29648606895675",
       "cosmeticIds": [
-         "Character_HaikuHeron"
+         "Backpack_HaikuHeron",
+         "Character_HaikuHeron",
+         "EID_HaikuHeron",
+         "Pickaxe_HaikuHeron"
       ]
    },
    {
