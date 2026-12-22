@@ -4757,6 +4757,13 @@
       ]
    },
    {
+      "guid": "647EA9F2954DABE9EEF80DE856261922",
+      "key": "3b754b1dd776e260c9758f848451295f6cb9855b5ecfa4b6f3f9be3e1f54584b",
+      "cosmeticIds": [
+         "CarBody_SwornSymptom"
+      ]
+   },
+   {
       "guid": "6494EB145120A8365BA3274A354E48EC",
       "key": "f3faaea769fff8504905c59bc1553fca1891c7a0aa86210ac3059b1afca4fdf4",
       "cosmeticIds": [
@@ -7392,6 +7399,13 @@
          "CarBody_TrackSpice",
          "Wheel_TrackSpice01",
          "Wheel_TrackSpice02"
+      ]
+   },
+   {
+      "guid": "A1F1F94392FE5678710FDB01D3C56FB2",
+      "key": "12ab1ec8c8c3aadb8821aa873b99ecdd5fadbc731b881eb2a97b01dc5fb0223a",
+      "cosmeticIds": [
+         "CarBody_RunwayBook"
       ]
    },
    {
@@ -10255,6 +10269,13 @@
       "key": "beca4e7f0e87bfbf88080e34dc3fe6b120f92c3c75521c6ec734310ee111618d",
       "cosmeticIds": [
          "Companion_CrescentNail"
+      ]
+   },
+   {
+      "guid": "E234EBEA491DF41530B229D6524D21AB",
+      "key": "e2ce823e07fcc7e4b35e8bf61a9dd189c60981d02a66eb37814be8d11b14c54f",
+      "cosmeticIds": [
+         "Character_CrayonGush"
       ]
    },
    {
