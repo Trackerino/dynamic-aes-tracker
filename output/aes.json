@@ -6285,6 +6285,13 @@
       "cosmeticIds": []
    },
    {
+      "guid": "876E908CC3A1824E060402256F7481EF",
+      "key": "28832de9a1e5625fdfc5a4dac46a928bf5f18f5994165fcb70a72919fdcd621a",
+      "cosmeticIds": [
+         "Character_UnmixedMocha"
+      ]
+   },
+   {
       "guid": "87F01091E4DA4FE3FFC9AD92A20A8DCE",
       "key": "a7ee50be5404579416d9042b216ac39e7b6184d37d574c172be65d9a2c3bd6ed",
       "cosmeticIds": []
@@ -10987,6 +10994,13 @@
          "EID_OutlineLove",
          "Glider_OutlineLove",
          "Pickaxe_OutlineLove"
+      ]
+   },
+   {
+      "guid": "F190FE3335CD7CA6830714F932DAEDEA",
+      "key": "701cb31fc50d054586699f97d0a237b0466996269b48eac8f334aabd20b0765a",
+      "cosmeticIds": [
+         "Character_SandedFerry"
       ]
    },
    {
