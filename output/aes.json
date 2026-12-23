@@ -4760,7 +4760,9 @@
       "guid": "647EA9F2954DABE9EEF80DE856261922",
       "key": "3b754b1dd776e260c9758f848451295f6cb9855b5ecfa4b6f3f9be3e1f54584b",
       "cosmeticIds": [
-         "CarBody_SwornSymptom"
+         "CarBody_SwornSymptom",
+         "Wheel_SwornSymptom01",
+         "Wheel_SwornSymptom02"
       ]
    },
    {
@@ -10275,7 +10277,13 @@
       "guid": "E234EBEA491DF41530B229D6524D21AB",
       "key": "e2ce823e07fcc7e4b35e8bf61a9dd189c60981d02a66eb37814be8d11b14c54f",
       "cosmeticIds": [
-         "Character_CrayonGush"
+         "Backpack_CrayonGush",
+         "Backpack_RepsSlate",
+         "Character_CrayonGush",
+         "Companion_GeckoWheat",
+         "EID_CrayonGush",
+         "Pickaxe_CrayonGush",
+         "Pickaxe_RepsSlate"
       ]
    },
    {
