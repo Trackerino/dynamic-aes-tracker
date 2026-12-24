@@ -11000,7 +11000,13 @@
       "guid": "F190FE3335CD7CA6830714F932DAEDEA",
       "key": "701cb31fc50d054586699f97d0a237b0466996269b48eac8f334aabd20b0765a",
       "cosmeticIds": [
-         "Character_SandedFerry"
+         "Backpack_SandedFerry",
+         "Backpack_ShorterShrubs",
+         "Character_SandedFerry",
+         "EID_SandedFerry",
+         "Pickaxe_ShorterShrubs",
+         "Shoes_SandedFerry",
+         "Wrap_ShorterShrubs"
       ]
    },
    {
