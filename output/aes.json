@@ -4726,6 +4726,13 @@
       ]
    },
    {
+      "guid": "638A7587403E3CC4154061FA26CDB9E5",
+      "key": "4f7e3068f60da88fdee3b89da448e0e5942e06124a584fd8f69f0efa5e07fefe",
+      "cosmeticIds": [
+         "EID_CourtCase"
+      ]
+   },
+   {
       "guid": "63B2E664F9DEE5B42299191174C3B3C3",
       "key": "53518e481a8f503005ab7a6311d260f271dbdf6d481fae7bd5d9211749c432cb",
       "cosmeticIds": []
@@ -6288,7 +6295,19 @@
       "guid": "876E908CC3A1824E060402256F7481EF",
       "key": "28832de9a1e5625fdfc5a4dac46a928bf5f18f5994165fcb70a72919fdcd621a",
       "cosmeticIds": [
-         "Character_UnmixedMocha"
+         "Backpack_AptlyGoose",
+         "Backpack_BleachPolo",
+         "Backpack_BlinksOuter",
+         "Backpack_TrapsOven",
+         "Backpack_UnmixedMocha",
+         "Character_UnmixedMocha",
+         "Pickaxe_AptlyGoose",
+         "Pickaxe_BleachPolo",
+         "Pickaxe_BlinksOuter",
+         "Pickaxe_TrapsOven",
+         "Pickaxe_UnmixedMocha",
+         "Shoes_UnmixedMocha",
+         "Wrap_TrapsOven"
       ]
    },
    {
@@ -11293,6 +11312,13 @@
       "key": "70101ea3958d30e01e5772e4b40f1d55c9d94b3098a44ed3d6741c6b2d534d0b",
       "cosmeticIds": [
          "EID_BarrelRoll"
+      ]
+   },
+   {
+      "guid": "F741480AF05BE70ADC5E40A76A9C3FC7",
+      "key": "45e2263bac260d9f9a1ef8c25f1195c3cb77c53334a17354d3a05522e46d8277",
+      "cosmeticIds": [
+         "Wheel_EmberCrow01"
       ]
    },
    {
