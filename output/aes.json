@@ -7433,7 +7433,8 @@
       "guid": "A1F1F94392FE5678710FDB01D3C56FB2",
       "key": "12ab1ec8c8c3aadb8821aa873b99ecdd5fadbc731b881eb2a97b01dc5fb0223a",
       "cosmeticIds": [
-         "CarBody_RunwayBook"
+         "CarBody_RunwayBook",
+         "Wheel_RunwayBook01"
       ]
    },
    {
